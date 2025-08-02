@@ -1,0 +1,34 @@
+body{
+    background-color: rgb(39, 131, 115);
+}
+
+
+
+nav{
+      margin-top: 50px; 
+      display: flex;
+      justify-content: space-around;
+}
+
+nav a{
+    text-decoration: none;
+    font-size: 15px;
+    color: white;
+    background-color: red;
+    padding: 20px;
+    border-radius: 30px;
+    width: 200px;
+    text-align: center; 
+}
+
+
+.rasmlar{
+margin-top: 50px;
+display: flex;
+justify-content: space-around;
+}
+
+.rasmlar img{
+width: 400px;
+height: 200px;
+}
